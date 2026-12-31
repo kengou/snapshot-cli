@@ -1,11 +1,11 @@
 module github.com/kengou/snapshot-cli
 
-go 1.26.0
+go 1.27
 
 require (
 	github.com/gophercloud/gophercloud/v2 v2.16.0
 	github.com/olekukonko/tablewriter v1.1.5
-	github.com/sapcc/go-api-declarations v1.25.1
+	github.com/sapcc/go-api-declarations v1.26.0
 	github.com/spf13/cobra v1.10.2
 	go.opentelemetry.io/otel v1.48.0
 	go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc v1.48.0
